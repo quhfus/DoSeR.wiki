@@ -2,7 +2,7 @@
 
 Our Python Word2Vec Rest Server delivers word2vec similarities between Wikipedia/DBpedia entities. Moreover, it is able to accept sentences/documents and computes a similarity score to one or more entities. 
 
-## Startup
+## Setup
 To start the Word2Vec Rest Server, you need the following python packages install:
 
 1. Python 2.7 or later
