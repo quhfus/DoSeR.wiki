@@ -23,7 +23,7 @@ If the server should be reachable from another host, you should install a proxy 
 
 ## Usage
 ###Word2Vec
-To compute the similarities between the entities Alan_Turing and Computer_science as well as Ada_Lovelace and Lord_Byron we use the JSON code below. Generally, you can concatenate as many comparisons as you want.
+To compute the similarities between the entities Alan_Turing and Computer_science as well as Ada_Lovelace and Lord_Byron we use the JSON code below. Generally, we can concatenate multiple entity pairs which should be compared.
 
     {
 	"data":["Alan_Turing|Computer_science", "Ada_Lovelace|Lord_Byron"]
@@ -32,4 +32,15 @@ To compute the similarities between the entities Alan_Turing and Computer_scienc
 We note that the entity names are similar as provided by Wikipedia/DBpedia.
 
 ###Doc2Vec
+With Doc2Vec we are able to infer a vector out of a text snippet. This vector is compared with the given entities vectors. In other words we compute the similarity between the given text and the entity describing texts of the given entities.
+    
+    {
+	"document":[{
+	"surfaceForm":"Ada Lovelace",
+	 "qryNr":"0",
+	 "context":"Lovelace was born 10 December 1815 as the only legitimate child of the poet George, Lord Byron and his wife Anne Isabella Noel. All Byron's other children were born out of wedlock to other women. Byron separated from his wife a month after Ada was born and left England forever four months later, eventually dying of disease in the Greek War of Independence when Ada was eight years old. Ada's mother remained bitter towards Lord Byron and promoted Ada's interest in mathematics and logic in an effort to prevent her from developing what she saw as the insanity seen in her father, but Ada remained interested in him despite this (and was, upon her eventual death, buried next to him at her request).",
+	 "candidates":["http://dbpedia.org/resource/Ada_Lovelace", "http://dbpedia.org/resource/Lord_Byron"]
+	}]
+    }
 
+The resulting similarity value is in the range between 0 and 2, with 2 meaning that the documents are identical. 
