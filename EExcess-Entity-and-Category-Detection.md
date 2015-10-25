@@ -6,7 +6,9 @@ For the Eexcess functions you have to download the following:
 * Eexcess Stand-alone jar
 * Doc2Vec Model
 * DBpedia HDT Files
+
 These files are available under
+
 * DBpedia Spotlight & English/German Models [DBpedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Run-from-a-JAR)
 
 ### Input Json Format
