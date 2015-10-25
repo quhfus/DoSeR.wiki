@@ -1,15 +1,21 @@
 # Entity and Category Detection
 Our Entity and Category Detection service detects entities and categories of paragraphs. We offer a Json rest interface which can be easily used to perform these tasks.
 
-### Download and Installation
+### Download
 For the Eexcess functions you have to download the following: 
 * Eexcess Stand-alone jar
 * Doc2Vec Model
 * DBpedia HDT Files
+* Configuration file
 
-These files are available under
+The files are available under
 
 * DBpedia Spotlight & English/German Models [DBpedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Run-from-a-JAR)
+
+### Installation
+Put Eexcess Stand-Alone jar and the configuration file into the same directory and adapt the configuration file accordingly. Executing the jar file starts an Apache Tomcat 7 server deploying the Eexcess web application. 
+
+Additionally, the eexcess application requires our Word2Vec Server [Server](https://github.com/quhfus/DoSeR/wiki/Word2Vec-Rest-Server) to run properly.
 
 ### Input Json Format
 * Set of Paragraphes: A textual paragraph containing "headline", "id" and "content".
