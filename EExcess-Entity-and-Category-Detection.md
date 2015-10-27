@@ -8,7 +8,7 @@ For the Eexcess functions you have to download the following:
 * DBpedia HDT Files
 * Configuration file
 
-The files are available under
+The files can be downloaded under this [Link](https://www.dropbox.com/s/qbsbp9zfpc7h8sx/eexcess_package.tar?dl=0)
 
 * DBpedia Spotlight & English/German Models [DBpedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Run-from-a-JAR)
 
