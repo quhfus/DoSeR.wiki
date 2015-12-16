@@ -1,20 +1,23 @@
 ###Default Parameters for DoSeR
 
-* PageRank:
-** Iterations=50
-* Graph reduction=25%
-* Jump Probability alpha=0.1
+1. PageRank
+  * Iterations=50
+  * Graph reduction=25%
+  * Jump Probability alpha=0.1
 
-* RandomWalk CorpusCreation RDF-KB:
-* Jump Probability alpha=0.1
-* Number of Walks=50000000
+2. RandomWalk Corpus Creation RDF-KB
+  * Jump Probability alpha=0.1
+  * Number of Walks=50000000
 
-* Word2Vec:
-* Architecture=Skip-Gram
-* Dimensions=400
-* Window-Size=8
-* Min-Occurrences=1
-* No sampling
+3. Word2Vec
+  * Architecture=Skip-Gram
+  * Dimensions=400
+  * Window-Size=8
+  * Min-Occurrences=1
+  * No sampling
 
-
+###Some Links to Gerbil Result Sheets
+  1. CoreKB: DBpedia (without categories) - Baseline [Gerbil Sheet](http://139.18.2.164:1235/gerbil/experiment?id=201512110005)
+  2. CoreKB: DBpedia (With categories), Optional KB: Wikipedia - [Gerbil Sheet](http://gerbil.aksw.org/gerbil/experiment?id=201507040000)
+     
 
