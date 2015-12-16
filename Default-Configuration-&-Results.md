@@ -1,7 +1,7 @@
 ###Default Parameters for DoSeR
 
 * PageRank:
-* Iterations=50
+** Iterations=50
 * Graph reduction=25%
 * Jump Probability alpha=0.1
 
