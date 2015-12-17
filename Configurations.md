@@ -20,4 +20,8 @@
   1. CoreKB: DBpedia (without categories) - Baseline [Gerbil Sheet](http://139.18.2.164:1235/gerbil/experiment?id=201512110005)
   2. CoreKB: DBpedia (With categories), Optional KB: Wikipedia - [Gerbil Sheet](http://gerbil.aksw.org/gerbil/experiment?id=201507040000)
      
+###Links to other entity disambiguation systems:
+1. [Wikifier](https://cogcomp.cs.illinois.edu/page/software_view/Wikifier)
+2. [AIDA](https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/)
+3. [AGDISTIS](http://aksw.org/Projects/AGDISTIS.html)
 
