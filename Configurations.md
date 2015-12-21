@@ -11,7 +11,7 @@
 
 3. Word2Vec
   * Architecture=Skip-Gram
-  * Dimensions=400
+  * Vector-dimensions=400 (as suggested by Mikolov et al.)
   * Window-Size=8
   * Min-Occurrences=1
   * No sampling
