@@ -18,7 +18,7 @@
 
 ###Some Links to Gerbil Result Sheets
   1. CoreKB: DBpedia (without categories) - Baseline [Gerbil Sheet](http://139.18.2.164:1235/gerbil/experiment?id=201512110005)
-  2. CoreKB: DBpedia (With categories), Optional KB: Wikipedia - [Gerbil Sheet](http://gerbil.aksw.org/gerbil/experiment?id=201507040000)
+  2. CoreKB: DBpedia (With categories), Optional KB: Wikipedia - [Gerbil Sheet](http://gerbil.aksw.org/gerbil/experiment?id=201507040000) (MSNBC-OLD)
      
 ###Links to other entity disambiguation systems:
 1. [Wikifier](https://cogcomp.cs.illinois.edu/page/software_view/Wikifier)
