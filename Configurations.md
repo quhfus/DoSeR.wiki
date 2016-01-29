@@ -8,6 +8,7 @@
 2. Disambiguation Algorithm
   * margin_1 = 0.5
   * margin_2 = 0.3
+  * lambda = 1.57
 
 3. Word2Vec
   * Architecture=Skip-Gram
